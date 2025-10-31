@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(*)",
+      "Write(*)",
+      "Skill(character_system)",
+      "Skill(inventory_system)",
+      "Skill(biography_system)",
+      "Skill(game_master)",
+      "Skill(ch00_start)",
+      "Skill(ch01_qi_refining)",
+      "Skill(ch02_foundation)",
+      "Skill(ch03_golden_core)",
+      "Skill(ch04_nascent_soul)",
+      "Skill(ch05_spirit_transformation)",
+      "Skill(ch06_tribulation)",
+      "Skill(ch07_ascension)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://aigw.netease.com",
+    "ANTHROPIC_AUTH_TOKEN": "536c6fnra5dgc669.vm77l93qoblln5t4zj51v7n8j7t35a96"
+  }
+}
